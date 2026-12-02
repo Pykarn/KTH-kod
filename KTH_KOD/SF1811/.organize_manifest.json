@@ -86,7 +86,7 @@
   "sha1": "8590bce52de838d919aae7e6bd0d3b34c52b3fc9"
  },
  "Exercises in SF1811 Optimization.pdf": {
-  "dest": "literature/Exercises in SF1811 Optimization.pdf",
+  "dest": "exercise/Exercises in SF1811 Optimization.pdf",
   "own": true,
   "sha1": "8590bce52de838d919aae7e6bd0d3b34c52b3fc9"
  },
@@ -312,7 +312,7 @@
   "sha1": "15d95edef3ff889c0bb55754c18068c2776331db"
  },
  "Note on linear programming duality.pdf": {
-  "dest": "literature/Note on linear programming duality.pdf",
+  "dest": "lecture/Note on linear programming duality.pdf",
   "own": true,
   "sha1": "1ad6428aeaefc6649eed12dc69885a4b2568dba9"
  },
@@ -328,7 +328,7 @@
   "sha1": "e30f9e4dd595d8f891980778b830022e3516c6f8"
  },
  "Theory results.pdf": {
-  "dest": "literature/Theory results.pdf",
+  "dest": "other/Theory results.pdf",
   "own": true,
   "sha1": "ba5ffa79bc2d3fda4f8fa7ea3899162c4e5b6d89"
  },
@@ -643,6 +643,18 @@
   "dest": "other/widgetData (5).js",
   "own": true,
   "sha1": "3f2bb750b4dde1a0fdc94642a7e80a7135231c63"
+ },
+ "widgetData (6).js": {
+  "added": "2026-12-02T13:52:39",
+  "dest": "other/widgetData (6).js",
+  "own": true,
+  "sha1": "0e2c80f6f71540327dadd5306480c6b07d003efb"
+ },
+ "widgetData (7).js": {
+  "added": "2026-12-02T13:52:39",
+  "dest": "other/widgetData (7).js",
+  "own": true,
+  "sha1": "68fac02f70b9fb5c504f8fea0613f40cff4a47b7"
  },
  "widgetData.js": {
   "added": "2026-11-16T13:33:21",

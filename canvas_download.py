@@ -306,6 +306,7 @@ class CourseCrawler:
         self.jobs = []
         self.reserved = set()         # paths picked for downloads still running
         self.done_files = set()       # Canvas file ids handled this run
+        self.failed_files = set()     # Canvas file ids that could not be fetched (yet)
         self.done_content = set()     # ("page", slug), ("assignment", id), ...
         self.done_external = set()    # external URLs handled this run
         self.module_items = {}        # module item id -> (item, module folder)
@@ -408,16 +409,31 @@ class CourseCrawler:
         file_id = str(file_id)
         if file_id in self.done_files:
             return
-        info = self.get_file_info(file_id, course_id)
+        has_verifier = bool(direct_url and "verifier=" in direct_url)
+        if file_id in self.failed_files and not has_verifier:
+            return  # already tried without luck; only retry with a verifier link
+        info = None
+        if file_id not in self.failed_files:
+            info = self.get_file_info(file_id, course_id)
         if info:
             self.download_file_info(info, subdir, origin)
-        elif direct_url and "verifier=" in direct_url:
-            # Not visible through the API, but a public "verifier" link works.
-            self.done_files.add(file_id)
-            if not self._download_plain(direct_url, subdir, origin, key=f"canvas:{file_id}"):
-                self._problem(f"file {file_id} (linked from {origin}) is not accessible")
-        else:
-            self.done_files.add(file_id)
+            return
+        # The API refused (common when the Files tab is hidden for students).
+        # Fall back to the normal download links a browser would use.
+        cid = course_id or self.cid
+        candidates = []
+        if has_verifier:
+            candidates.append(direct_url)
+        candidates += [f"{CANVAS_URL}/courses/{cid}/files/{file_id}/download?download_frd=1",
+                       f"{CANVAS_URL}/files/{file_id}/download?download_frd=1"]
+        for url in candidates:
+            if self._download_plain(url, subdir, origin, key=f"canvas:{file_id}",
+                                    fallback_name=f"file_{file_id}"):
+                self.done_files.add(file_id)
+                self.failed_files.discard(file_id)
+                return
+        if file_id not in self.failed_files:
+            self.failed_files.add(file_id)
             self._problem(f"file {file_id} (linked from {origin}) is not accessible")
 
     def download_file_info(self, info, subdir, origin):
@@ -429,7 +445,9 @@ class CourseCrawler:
         self.done_files.add(fid)
         name = safe_name(info.get("display_name") or info.get("filename"), f"file_{fid}")
         url = info.get("url")
-        if info.get("locked_for_user") or info.get("hidden_for_user") or not url:
+        # Note: "hidden_for_user" files ("only available with link") can still be
+        # downloaded when Canvas gives a URL, so only a missing URL or a lock stops us.
+        if info.get("locked_for_user") or not url:
             reason = info.get("lock_explanation") or "locked or hidden"
             reason = re.sub(r"<[^>]+>", "", reason).strip()
             self._problem(f"{name}: {reason} (from {origin})")

@@ -17,7 +17,7 @@
   "sha1": "904f5385a6c79b04775d2ef53059a7acb02e650f"
  },
  "Case Study 2026.pdf": {
-  "dest": "other/Case Study 2026.pdf",
+  "dest": "exercise/Case Study 2026.pdf",
   "own": true,
   "sha1": "6000e0d1b3e912139840590a32821dd623d77ed5"
  },
@@ -323,6 +323,12 @@
   "own": true,
   "sha1": "39a99ed3f569e313fe0cc17fd8a6ffa25718dfea"
  },
+ "Course Overview/widgetData (10).js": {
+  "added": "2026-12-02T13:50:12",
+  "dest": "other/widgetData (10).js",
+  "own": true,
+  "sha1": "bd54d154992e89a92b2d0c32e2996876362ac018"
+ },
  "Course Overview/widgetData (2).js": {
   "added": "2026-11-16T13:31:20",
   "dest": "other/widgetData (2).js",
@@ -358,6 +364,18 @@
   "dest": "other/widgetData (7).js",
   "own": true,
   "sha1": "c619b8e29581e1b0602cadbba30d5eee6c43dad0"
+ },
+ "Course Overview/widgetData (8).js": {
+  "added": "2026-12-02T13:50:12",
+  "dest": "other/widgetData (8).js",
+  "own": true,
+  "sha1": "04687324be7c21acb926bf15fcce3db96726f726"
+ },
+ "Course Overview/widgetData (9).js": {
+  "added": "2026-12-02T13:50:12",
+  "dest": "other/widgetData (9).js",
+  "own": true,
+  "sha1": "68fac02f70b9fb5c504f8fea0613f40cff4a47b7"
  },
  "Course Overview/widgetData.js": {
   "added": "2026-11-16T13:31:20",
@@ -471,6 +489,12 @@
   "own": true,
   "sha1": "ff5dfc225eda324cd624d930092eef30a5045876"
  },
+ "KTH 200 år 2027.jpg": {
+  "added": "2026-12-02T13:50:12",
+  "dest": "other/KTH 200 år 2027.jpg",
+  "own": true,
+  "sha1": "7fb1d223c1a41b97f7846cd385e818e7b9783f50"
+ },
  "KTH logo 200 guld 394.png": {
   "added": "2026-12-02T13:07:56",
   "dest": "other/KTH logo 200 guld 394.png",
@@ -486,6 +510,18 @@
   "dest": "exercise/Lab 2 - New_2.pdf",
   "own": true,
   "sha1": "cff05a7c2c6b850bd15c6892a3553b3325e0e40c"
+ },
+ "Lab 3 - HT26.pdf": {
+  "added": "2026-12-02T13:50:12",
+  "dest": "exercise/Lab 3 - HT26.pdf",
+  "own": true,
+  "sha1": "4353b305ee218f5f745617b4f17a1d7ff24619b7"
+ },
+ "Lab 4 - HT26.pdf": {
+  "added": "2026-12-02T13:50:12",
+  "dest": "exercise/Lab 4 - HT26.pdf",
+  "own": true,
+  "sha1": "1022019ba37652fd21608d247af26a22317ca8b0"
  },
  "Lab1 & Lab P+.html": {
   "added": "2026-11-16T13:31:20",
@@ -522,7 +558,7 @@
   "sha1": "12360ba6868e26a1583dd32de060fc5f734683b7"
  },
  "Modeling Techniques FAQ’s.pdf": {
-  "dest": "literature/Modeling Techniques FAQ’s.pdf",
+  "dest": "other/Modeling Techniques FAQ’s.pdf",
   "own": true,
   "sha1": "96d77694dfa1a34532668c96e67b2fe5592f5a77"
  },
@@ -679,6 +715,12 @@
   "dest": "other/lab rubric.jpg",
   "own": true,
   "sha1": "a1295298985867407bd19d52627d5674fcc57fd6"
+ },
+ "widgetData (2).js": {
+  "added": "2026-12-02T13:50:12",
+  "dest": "other/widgetData (2)_1.js",
+  "own": true,
+  "sha1": "297d3a11b3637872fbc7bed8b2b4d02f050c2dcb"
  },
  "widgetData.js": {
   "added": "2026-12-02T13:07:56",

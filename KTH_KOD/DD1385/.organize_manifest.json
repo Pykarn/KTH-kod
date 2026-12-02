@@ -40,7 +40,7 @@
   "sha1": "9f2f081c334fd4656ea86810b54b4668a33318a1"
  },
  "Audiobook.java": {
-  "dest": "other/Audiobook.java",
+  "dest": "exercise/Audiobook.java",
   "own": true,
   "sha1": "9537dc2b228acbdbb2288b2cde859097492ee7c4"
  },
@@ -50,7 +50,7 @@
   "sha1": "95a9dbaadfad67fb2df622d478d496c02821bb06"
  },
  "AwtDemo1.java": {
-  "dest": "other/AwtDemo1.java",
+  "dest": "exercise/AwtDemo1_1.java",
   "own": true,
   "sha1": "2d836b592501da3c55452ace45487eb67198c8ae"
  },
@@ -110,7 +110,7 @@
   "sha1": "d6930637c1485a358df5671a18e12e765be10b86"
  },
  "ColorMix.java": {
-  "dest": "exercise/ColorMix_1.java",
+  "dest": "lecture/ColorMix_1.java",
   "own": true,
   "sha1": "338ea85477872638cb2ba45019fdc6c801c768aa"
  },
@@ -190,17 +190,17 @@
   "sha1": "8f013be9c17800d13fa21851f51d3d2c02ff1e1b"
  },
  "F6.pdf": {
-  "dest": "exercise/F6.pdf",
+  "dest": "lecture/F6.pdf",
   "own": true,
   "sha1": "0b8e8dfd012b341cb835ea7fdf5b5f6efc5bf942"
  },
  "F9.pdf": {
-  "dest": "other/F9.pdf",
+  "dest": "lecture/F9.pdf",
   "own": true,
   "sha1": "be569e82df4b2ddf6837023441e149f9ca3b52cf"
  },
  "Facit_Quiz2020-04-16.pdf": {
-  "dest": "exam/Facit_Quiz2020-04-16.pdf",
+  "dest": "exercise/Facit_Quiz2020-04-16.pdf",
   "own": true,
   "sha1": "b73a279f43252d3c6f6a2072ff6742fa7ecfff4b"
  },
@@ -210,7 +210,7 @@
   "sha1": "c795f4fc1f40f3793cc1d9a4659d447f61c6e1d3"
  },
  "Fraction-2.pdf": {
-  "dest": "literature/Fraction-2.pdf",
+  "dest": "exercise/Fraction-2.pdf",
   "own": true,
   "sha1": "38299ffd6daf9feb9a2fa5ad5cd5ce3113828668"
  },
@@ -280,6 +280,12 @@
   "own": true,
   "sha1": "2836481872b9d057222e3a616dc1df06ea43d6b2"
  },
+ "Hederskodex/widgetData (3).js": {
+  "added": "2026-12-02T13:46:05",
+  "dest": "other/widgetData (3)_1.js",
+  "own": true,
+  "sha1": "297d3a11b3637872fbc7bed8b2b4d02f050c2dcb"
+ },
  "Hederskodex/widgetData.js": {
   "added": "2026-11-16T13:29:21",
   "dest": "other/widgetData_1.js",
@@ -333,7 +339,7 @@
   "sha1": "7e5464a14c817d2229f779565b2362e459ca060f"
  },
  "MyButton_Timer.java": {
-  "dest": "other/MyButton_Timer.java",
+  "dest": "exercise/MyButton_Timer_1.java",
   "own": true,
   "sha1": "35de96e02bde63c41c30852783453c4c88bbe988"
  },
@@ -363,7 +369,7 @@
   "sha1": "c7d477cc5f573e36d87233ebc4058fb188fd2e00"
  },
  "Point.java": {
-  "dest": "exercise/Point_1.java",
+  "dest": "lecture/Point_1.java",
   "own": true,
   "sha1": "a409e4407316a4dd8399c4db79541981332a2ab7"
  },
@@ -532,7 +538,7 @@
   "sha1": "6b96555fff01f980f792cef524d0b2916b2072ba"
  },
  "fraction-analysis.pdf": {
-  "dest": "literature/fraction-analysis.pdf",
+  "dest": "exercise/fraction-analysis.pdf",
   "own": true,
   "sha1": "9b50c7ab0788a8dea7a537f5db9fc61f76337850"
  },
@@ -2197,7 +2203,7 @@
   "sha1": "e14954eee6b76db6a38ed37eff0c41c0cdfe3b77"
  },
  "lpbook-teachers.pdf": {
-  "dest": "literature/lpbook-teachers.pdf",
+  "dest": "other/lpbook-teachers.pdf",
   "own": true,
   "sha1": "7dc607848a7018f0d6747de183d1c29ee4e6e9f8"
  },
@@ -2224,7 +2230,7 @@
   "sha1": "0d2cf90371d43335d7554de8355206e5dfcce157"
  },
  "notes.pdf": {
-  "dest": "literature/notes.pdf",
+  "dest": "other/notes.pdf",
   "own": true,
   "sha1": "f6c440dc72fe91b488ccdd615886b82fcbb27cba"
  },
@@ -2250,7 +2256,7 @@
   "sha1": "8223bdb8ad8569c402871a7ac4584d7d0eeeaf92"
  },
  "slides-intro.pdf": {
-  "dest": "literature/slides-intro.pdf",
+  "dest": "lecture/slides-intro.pdf",
   "own": true,
   "sha1": "edd59864810ff1fd8c698ee810d3699a4f19e6a8"
  },
@@ -2274,6 +2280,12 @@
   "dest": "other/widgetData (2).js",
   "own": true,
   "sha1": "5ee1b4c89f4c47160d82d4760b1704d5fa7c66e1"
+ },
+ "widgetData (3).js": {
+  "added": "2026-12-02T13:46:05",
+  "dest": "other/widgetData (3).js",
+  "own": true,
+  "sha1": "07aa45e8289e8ae076a607556e3018bac4604f87"
  },
  "widgetData.js": {
   "added": "2026-11-16T13:29:21",
@@ -2381,6 +2393,12 @@
   "dest": "exam/DD1385-20210108.pdf",
   "own": true,
   "sha1": "22b16798aed4d536f1cfb593facca2c58d4242d2"
+ },
+ "Översikt/DD1385_Designmönster.pdf": {
+  "added": "2026-12-02T13:46:05",
+  "dest": "other/DD1385_Designmönster.pdf",
+  "own": true,
+  "sha1": "c7be44d2d58f718dcddfc23d15099aacd0e37357"
  },
  "Översikt/Examination och Betyg.html": {
   "added": "2026-11-16T13:29:21",
@@ -2793,6 +2811,12 @@
   "dest": "exercise/widgetData (2).js",
   "own": true,
   "sha1": "c619b8e29581e1b0602cadbba30d5eee6c43dad0"
+ },
+ "Översikt/widgetData (3).js": {
+  "added": "2026-12-02T13:46:05",
+  "dest": "exercise/widgetData (3).js",
+  "own": true,
+  "sha1": "bd54d154992e89a92b2d0c32e2996876362ac018"
  },
  "Översikt/widgetData.js": {
   "added": "2026-11-16T13:29:21",
