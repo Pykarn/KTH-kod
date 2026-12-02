@@ -1,0 +1,148 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><base href='https://canvas.kth.se/'><title>Examinerande uppgift: Labb6</title><style>body{font-family:system-ui,sans-serif;max-width:50rem;margin:2rem auto;padding:0 1rem;line-height:1.5}img{max-width:100%}</style></head><body><h1>Examinerande uppgift: Labb6</h1>
+<h1><strong>Laboration 6 - </strong><strong>Felsökning av ett obfuskerat program med hjälp av AI</strong></h1>
+<h2><strong><br>Mål</strong></h2>
+<p>Målet med laborationen är att träna på systematisk felsökning, kodanalys och problemlösning med hjälp av AI, även när källkoden är obfuskerad och dokumentationen är begränsad eller inte finns tillgänglig.<strong><br></strong></p>
+<h2><strong>Bakgrund</strong></h2>
+<p>För en tid sedan fick ditt företag i uppdrag av en universitetskund att utveckla ett program utifrån deras verksamhetsbehov. Ditt företaget tog fram en lösning, genomförde utvecklingsarbetet och levererade programmet till beställaren.</p>
+<p>Av säkerhetsskäl och för att skydda företagets ursprungliga implementation levererades programmet i en <span><strong>obfuskerad version</strong></span>.</p>
+<p>En tid efter leveransen kontaktar beställaren företaget igen. De har upptäckt att programmet inte fungerar som förväntat och meddelar att programmet fungerar konstigt ibland och de tror att det har med rättigheter och behörigheter att göra. Beställaren lämnar dock inga ytterligare detaljer om vilka problem som har upptäckts eller var i programmet de förekommer. Dessutom det kan ju finnas andra buggar som de inte har upptäckt.</p>
+<p>Företaget beslutar sig för att undersöka problemet. När utvecklingsteamet går igenom företagets fildatabas upptäcker de dessvärre att den ursprungliga källkoden inte längre finns tillgänglig. Det enda som finns kvar är den obfuskerade versionen av programmet som tidigare levererades till kunden.</p>
+<p>Eftersom originalkoden saknas behöver företaget hitta ett annat sätt att identifiera och åtgärda problemen. Företaget beslutar därför att använda AI som ett stöd i felsökningsarbetet.</p>
+<h2><strong>Din uppgift</strong></h2>
+<p>Du har fått i uppdrag att agera utvecklare och hjälpa företaget att undersöka programmet.</p>
+<p>Med hjälp av <a class="inline_disabled" href="https://www.kth.se/student/it/software/ai-tjanster/microsoft-copilot/microsoft-copilot-chat-student-1.1450106" target="_blank"><span><strong>Microsoft Copilot Chat</strong></span></a> ska du analysera den obfuskerade koden, identifiera och lokalisera buggarna samt föreslå lämpliga korrigeringar.</p>
+<p>Du får informationen att det finns minst en bugg, men det kan alltså finnas flera buggar . En av dem berör hanteringen av behörigheter och rättigheter. De eventuell övriga buggar måste du själv med hjälp av MS copilot och din analys av koden upptäcka.</p>
+<p>Det är inte ett krav att återskapa den ursprungliga källkoden. Däremot kan det underlätta felsökningen att låta Copilot hjälpa dig att förstå programmets struktur, funktioner och logik. När du har hittat buggarna så ska du åtgärda dem så att programmet fungerar.</p>
+<h2><strong>Genomförande</strong></h2>
+<ol>
+<li>
+<div>
+<div>
+<p>Öppna den tillhandahållna obfuskerade programfilen som finns i Kth-git.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Använd Microsoft Copilot Chat för att analysera och undersöka koden.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Försök förstå programmets olika delar och hur de samverkar.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Identifiera samtliga buggarna.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Undersök varför respektive bugg uppstår.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Föreslå och genomför lämpliga korrigeringar.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Testa programmet för att kontrollera att buggarna är åtgärdade.</p>
+</div>
+</div>
+</li>
+</ol>
+<h2><strong>Redovisning</strong></h2>
+<p>Din redovisning ska innehålla följande:</p>
+<ul>
+<li>
+<div>
+<div>
+<p><span><strong>Identifierade buggar:</strong></span> Beskriv samtliga <span style="text-decoration: line-through;">fem</span> (antal buggar är alltså inte känt) buggar och var i programmet de finns.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p><span><strong>Orsaksanalys:</strong></span> Förklara varför respektive bugg uppstår och vilka konsekvenser den kan få.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p><span><strong>Åtgärder:</strong></span> Beskriv hur du har korrigerat respektive bugg.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p><span><strong>AI-användning:</strong></span> Beskriv hur du har använt Copilot under felsökningsarbetet. Ladda upp och ta med de frågor och instruktioner som du har ställt till AI:n och de förslag och svar du har fått från AI.</p>
+</div>
+</div>
+</li>
+</ul>
+<div>
+<ul>
+<li><span><strong>Verifiering:</strong></span> Beskriv hur du har testat att korrigeringarna fungerar.</li>
+<li>
+<p><span><strong>Pålitlighet:</strong></span> Har du och AI kunnat gissa rätt säkert vilken klass och metod är till vilken uppgift? Finns det delar av koden som fortfarande osäkra, vilka? och i så fall varför kan man aldrig vara säker trots hjälp av AI?</p>
+<p>&nbsp;</p>
+</li>
+</ul>
+</div>
+<h2><strong>Viktigt att tänka på</strong></h2>
+<ul>
+<li>
+<div>
+<div>
+<p>Du behöver inte återskapa originalkoden, men det skulle hjälpa både dig och AI en snabbare utveckling.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Du måste använda MS Copilot Chat som stöd under hela felsökningsprocessen.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Du ansvarar själv för att granska AI:ns förslag och kontrollera att de är korrekta.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Samtliga (så många som möjlig) buggar ska identifieras och behandlas.</p>
+</div>
+</div>
+</li>
+<li>
+<div>
+<div>
+<p>Det räcker inte att bara låta AI:n föreslå ändringar. Du ska också kunna förklara varför ändringarna behövs.</p>
+</div>
+</div>
+</li>
+</ul>
+<p>&nbsp;</p>
+</body></html>

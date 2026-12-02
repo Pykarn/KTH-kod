@@ -1,34 +1,31 @@
 <!DOCTYPE html><html><head><meta charset='utf-8'><base href='https://canvas.kth.se/'><title>Homework 3 (P+)</title><style>body{font-family:system-ui,sans-serif;max-width:50rem;margin:2rem auto;padding:0 1rem;line-height:1.5}img{max-width:100%}</style></head><body><h1>Homework 3 (P+)</h1><p><b>Deadline:</b> 2026-12-11T18:00:00Z</p>
 <p><strong>HOMEWORK 3 P+ </strong><span>(Constraints)</span></p>
 <p><strong>Important requirement: </strong><span>To be able to pass the P+ assignment, the P assignment has to pass.</span></p>
-<p><strong>TASKS (P+):&nbsp;</strong></p>
+<p><strong>TASKS (P+):</strong></p>
 <ol>
-<li aria-level="1"><span>Write a relational algebra expression for each of the following statements using your own schemas. For each expression, write an explanation for what is happening in the expression.&nbsp;</span></li>
-<ol>
-<li aria-level="2"><span>A list of UserIDs of all the users who have made at least 5 posts with 10 or more likes.</span></li>
-<li aria-level="2"><span>A list containing the average number of likes on a post made by users with more than 50 friends compared to users with 50 friends or less.</span></li>
-<li aria-level="2"><span>A list of PostIDs along with the percentage of likes originating from users who were subscribed when they liked the post.</span></li>
+<li aria-level="1"><span>Write a relational algebra expression for each of the following statements using your own schemas. For each expression,</span><strong> write an explanation for what is happening in the expression</strong><span>. </span><span><br></span><span>You may utilize your expression from a) in task b)</span></li>
 </ol>
-</ol>
+<p><i><span>&nbsp; &nbsp; &nbsp; In this task, you wish to investigate whether attachments are more common in posts from events.</span></i></p>
+<p><span>&nbsp; &nbsp; &nbsp; a) A list of all PostURLs for all posts that do not have attachments, followed by a column of zeros to represent that they do not have any attachments. To achieve this, you may use the table </span><i><span>Zero</span></i><span>, which is a table containing a single cell with the number 0. Make sure to give the column of zeros an appropriate attribute name.</span></p>
+<p><span>&nbsp; &nbsp; &nbsp; b) A list containing the average number of attachments on posts from events and from posts taken outside of events. A post is considered related to an event if it is taken at the same place and during the same time as an event.&nbsp;</span></p>
 <p>&nbsp;</p>
-<ol>
-<li aria-level="1"><span>Explain each of the following constraints and give at least 1 example for each from your database design.&nbsp;</span></li>
-<ol>
-<li aria-level="2"><span>Referential integrity constraint</span></li>
-<li aria-level="2"><span>Domain constraint</span></li>
-<li aria-level="2"><span>Key constraint</span></li>
-</ol>
-</ol>
-<p><span>Each example must be presented as a relational algebra expression which you must also explain and clarify.</span></p>
+<p><span>2. Explain each of the following constraints and give at least 1 example for each from your database design.&nbsp;</span></p>
+<p><span>&nbsp; &nbsp; &nbsp; &nbsp; a) Referential integrity constraint</span></p>
+<p><span>&nbsp; &nbsp; &nbsp; &nbsp; b) Domain constraint</span></p>
+<p><span>&nbsp; &nbsp; &nbsp; &nbsp; c) Key constraint</span></p>
+<p><span>Each example must be presented as a relational algebra expression, which you must also explain and clarify.</span></p>
 <p><strong>Important notes:&nbsp;</strong></p>
-<p><span>For the example regarding domain constraints, you cannot use that attributes must be atomic or that each attribute only has one data type, since neither of these can be expressed as a relational algebra expression.</span></p>
+<ul>
+<li aria-level="1"><span>For the example regarding domain constraints, you cannot use that attributes must be atomic or that each attribute only has one data type, since neither of these can be expressed as a relational algebra expression.</span></li>
+</ul>
 <p><strong>Grading Criteria</strong><span>:</span></p>
 <ul>
 <li aria-level="1"><span>Are the explanations correct and thorough?</span></li>
+<li aria-level="1"><span>Do the expressions follow the standard from the book?</span></li>
+<li aria-level="1"><span>Are the relational algebra expressions presented in a readable manner?</span></li>
 <li aria-level="1"><span>Is at least 1 correct example given per constraint?</span></li>
 <li aria-level="1"><span>Is each example correctly expressed as a relational algebra expression?</span></li>
-<li aria-level="1"><span>Is each relational algebra expression explained with words?</span></li>
+<li aria-level="1"><span>Is each relational algebra expression explained in words?</span></li>
 <li aria-level="1"><span>Is the relational algebra expression correct?</span></li>
 </ul>
-<p>&nbsp;</p>
 </body></html>

@@ -1,4 +1,16 @@
 {
+ "197729-large_609_300.jpg": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/197729-large_609_300.jpg",
+  "own": true,
+  "sha1": "e5cd4c65db12ceae7913bfd4b6aa39a6d3e7d8c4"
+ },
+ "22bf7f41-22bd-4f88-ac1e-7e53c066a203 (1).jpg": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "lecture/22bf7f41-22bd-4f88-ac1e-7e53c066a203 (1).jpg",
+  "own": true,
+  "sha1": "dbe4bcf149a80cd01c6206b0dd595c0612677954"
+ },
  "Case Study 2025.pdf": {
   "dest": "other/Case Study 2025.pdf",
   "own": true,
@@ -160,7 +172,7 @@
   "sha1": "882464be09dedb9bca5f3217a71e7e8426b8ae03"
  },
  "Course Overview/No use of generative AI tools allowed.html": {
-  "added": "2026-11-16T13:31:20",
+  "added": "2026-12-02T13:07:56",
   "dest": "other/No use of generative AI tools allowed.html",
   "own": true,
   "sha1": "0039fee6cb96240af87d17f2b9844d8a59b475bd"
@@ -183,6 +195,12 @@
   "own": true,
   "sha1": "3c89a41c0b83411df97bf49cbc0f569f0e7ea95c"
  },
+ "Course Overview/app (2).js": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/app (2).js",
+  "own": true,
+  "sha1": "8779f1da8aefc9b57864bdd112f940bdab8aae78"
+ },
  "Course Overview/app.js": {
   "added": "2026-11-16T13:31:20",
   "dest": "other/app.js",
@@ -194,6 +212,11 @@
   "dest": "other/apple-touch-icon-KTH-logo-180x180.png",
   "own": true,
   "sha1": "d83e1071b1eeb26722fe122187702e08cc515628"
+ },
+ "Course Overview/backtotop (2).js": {
+  "dest": "other/backtotop.js",
+  "own": false,
+  "sha1": "7b63a1895a8ffacf2acd590b54ceaf3ef0a2bdc2"
  },
  "Course Overview/backtotop.js": {
   "added": "2026-11-16T13:31:20",
@@ -212,6 +235,11 @@
   "dest": "other/core-c52fee0f523fd5467f7528d330526156.js",
   "own": true,
   "sha1": "6b96555fff01f980f792cef524d0b2916b2072ba"
+ },
+ "Course Overview/klaro-no-css (2).js": {
+  "dest": "other/klaro-no-css.js",
+  "own": false,
+  "sha1": "3807f847d43fe5c0af6f0bf3b230a22edc836e65"
  },
  "Course Overview/klaro-no-css.js": {
   "added": "2026-11-16T13:31:20",
@@ -313,6 +341,24 @@
   "own": true,
   "sha1": "0efaa24c3b02c44f940bd126a00edeb5b1f63d8e"
  },
+ "Course Overview/widgetData (5).js": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/widgetData (5).js",
+  "own": true,
+  "sha1": "9d0e733bf9893752d488967e30d40f2b3ba93b7c"
+ },
+ "Course Overview/widgetData (6).js": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/widgetData (6).js",
+  "own": true,
+  "sha1": "3f2bb750b4dde1a0fdc94642a7e80a7135231c63"
+ },
+ "Course Overview/widgetData (7).js": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/widgetData (7).js",
+  "own": true,
+  "sha1": "c619b8e29581e1b0602cadbba30d5eee6c43dad0"
+ },
  "Course Overview/widgetData.js": {
   "added": "2026-11-16T13:31:20",
   "dest": "other/widgetData.js",
@@ -323,6 +369,12 @@
   "dest": "other/DB module.jpg",
   "own": true,
   "sha1": "8735cc02c1a2460407c88e18c22df5847639b723"
+ },
+ "Dubbdäck (Jon Lindhe, KTH)-SoMe.jpg": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/Dubbdäck (Jon Lindhe, KTH)-SoMe.jpg",
+  "own": true,
+  "sha1": "20520f8f40c703bc7dd42baaa091429b0ea3543a"
  },
  "Homework 1 (P).html": {
   "added": "2026-11-16T13:31:20",
@@ -349,16 +401,16 @@
   "sha1": "bc78b1fbc01d09f28930d0bc401f7c003c781d20"
  },
  "Homework 3 (P).html": {
-  "added": "2026-11-16T13:31:20",
+  "added": "2026-12-02T13:07:56",
   "dest": "exercise/Homework 3 (P).html",
   "own": true,
-  "sha1": "a7aa0f5d33ab2825c59f9d2b4d4f75cb2874f456"
+  "sha1": "f389dda1de2f0c4851539fd371a2f470d44a716d"
  },
  "Homework 3 (P+).html": {
-  "added": "2026-11-16T13:31:20",
+  "added": "2026-12-02T13:07:56",
   "dest": "exercise/Homework 3 (P+).html",
   "own": true,
-  "sha1": "4fa28478dd0bc986cdfa4008c6a92c03d2f02b0c"
+  "sha1": "aaf957bc0be5bf9b9950a4fd490a4ecc6932586b"
  },
  "Homework 4 (P).html": {
   "added": "2026-11-16T13:31:20",
@@ -370,6 +422,12 @@
   "dest": "other/Homework rubric 3.jpg",
   "own": true,
   "sha1": "3eb2cf8f7124c0f9f08a388819ae13bc80768d3e"
+ },
+ "IMG_4955_1_16_9.jpg": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/IMG_4955_1_16_9.jpg",
+  "own": true,
+  "sha1": "55283b6c79656938805d8b084fdb57193c55b46f"
  },
  "INST_ 2025 Homework 3.docx (1).pdf": {
   "dest": "exercise/INST_ 2025 Homework 3.docx (1).pdf",
@@ -386,10 +444,38 @@
   "own": true,
   "sha1": "fa658ef383e7c0dc5db2f30f63e8feb7ee537bc3"
  },
+ "INST_ 2026 Homework 3.docx-3.pdf": {
+  "dest": "exercise/INST_ 2025 Homework 3.docx (1).pdf",
+  "own": false,
+  "sha1": "af8a6d06a6ebb177a9341e6a1dd838cc5c259732"
+ },
+ "INST_ 2026 Homework 3.docx.pdf": {
+  "dest": "exercise/INST_ 2025 Homework 3.docx (1).pdf",
+  "own": false,
+  "sha1": "af8a6d06a6ebb177a9341e6a1dd838cc5c259732"
+ },
  "INST_ 2026 Homework 4.docx.pdf": {
   "dest": "exercise/INST_ 2026 Homework 4.docx.pdf",
   "own": true,
   "sha1": "483796b99a65606d7fdee08fc7a8f8b7aeba3299"
+ },
+ "Industriel bioteknologi 03_1252_550.jpg": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/Industriel bioteknologi 03_1252_550.jpg",
+  "own": true,
+  "sha1": "d99df7cfe6b2ff869f621feaa1d0c5bf637f80ee"
+ },
+ "Julbild polopoly_609_300.jpg": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/Julbild polopoly_609_300.jpg",
+  "own": true,
+  "sha1": "ff5dfc225eda324cd624d930092eef30a5045876"
+ },
+ "KTH logo 200 guld 394.png": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/KTH logo 200 guld 394.png",
+  "own": true,
+  "sha1": "883f7fbfca0166f8fa9e68c416778211b2663568"
  },
  "Lab 2 - New.pdf": {
   "dest": "exercise/Lab 2 - New.pdf",
@@ -417,6 +503,18 @@
   "dest": "exercise/Lab2 & Lab2 P+.html",
   "own": true,
   "sha1": "364344876a2750bf2e4c2045cb95f3c719e549ef"
+ },
+ "Lab3 & Lab3 P+.html": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "exercise/Lab3 & Lab3 P+.html",
+  "own": true,
+  "sha1": "e2bab89696910c31ee38bdc0e9cf2195b9afec89"
+ },
+ "Lab4 & Lab4 P+.html": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "exercise/Lab4 & Lab4 P+.html",
+  "own": true,
+  "sha1": "8a83ee20c449583bf2a332334606ed693f2128c1"
  },
  "Local Lab Setup-1.pdf": {
   "dest": "other/Local Lab Setup-1.pdf",
@@ -547,7 +645,31 @@
   "own": true,
   "sha1": "f276bb13d4bd5309d06caa109aeed5c1cb902d0a"
  },
+ "Screenshot 2026-11-27 at 13.28.42.png": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/Screenshot 2026-11-27 at 13.28.42.png",
+  "own": true,
+  "sha1": "cc86c1326618399bf2434b91e3db0cd56afdf1ba"
+ },
+ "Sebastian Stichel_609_300.jpg": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/Sebastian Stichel_609_300.jpg",
+  "own": true,
+  "sha1": "8926415592e11a3bccc94bd47d87853683cac431"
+ },
  "_course_name": "DD1368 HT26 Databasteknik för D (10837)",
+ "connect.py": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "exercise/connect.py",
+  "own": true,
+  "sha1": "bdc9a1eb8e854641502fe0be3d7105712a5ff855"
+ },
+ "fraga-student-puffbild-erik-nora-updat-500x300px.jpg": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/fraga-student-puffbild-erik-nora-updat-500x300px.jpg",
+  "own": true,
+  "sha1": "2de77f0baeac6fdc05e9e808c6c1a2c3672e6096"
+ },
  "grading system-2.png": {
   "dest": "other/grading system-2.png",
   "own": true,
@@ -557,5 +679,11 @@
   "dest": "other/lab rubric.jpg",
   "own": true,
   "sha1": "a1295298985867407bd19d52627d5674fcc57fd6"
+ },
+ "widgetData.js": {
+  "added": "2026-12-02T13:07:56",
+  "dest": "other/widgetData_1.js",
+  "own": true,
+  "sha1": "d27039f70fbd8d1ca6eddddddf3f3c35d47e0d27"
  }
 }

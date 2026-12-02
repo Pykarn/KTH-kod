@@ -274,6 +274,12 @@
   "own": true,
   "sha1": "03975668c4c5e00c5ca909e5b7f4ec8badc6eaa6"
  },
+ "Hederskodex/widgetData (2).js": {
+  "added": "2026-12-02T13:06:55",
+  "dest": "other/widgetData (2)_1.js",
+  "own": true,
+  "sha1": "2836481872b9d057222e3a616dc1df06ea43d6b2"
+ },
  "Hederskodex/widgetData.js": {
   "added": "2026-11-16T13:29:21",
   "dest": "other/widgetData_1.js",
@@ -2263,6 +2269,12 @@
   "own": false,
   "sha1": "8caad623ac4f9734a25ceb501a362f22f7b0ae9b"
  },
+ "widgetData (2).js": {
+  "added": "2026-12-02T13:06:55",
+  "dest": "other/widgetData (2).js",
+  "own": true,
+  "sha1": "5ee1b4c89f4c47160d82d4760b1704d5fa7c66e1"
+ },
  "widgetData.js": {
   "added": "2026-11-16T13:29:21",
   "dest": "other/widgetData.js",
@@ -2395,16 +2407,28 @@
   "sha1": "471ab2e42c2e577ff921d664904cb9998462b70a"
  },
  "Översikt/Examinerande uppgift_ Labb4.html": {
-  "added": "2026-11-16T13:29:21",
+  "added": "2026-12-02T13:06:55",
   "dest": "exercise/Examinerande uppgift_ Labb4.html",
   "own": true,
-  "sha1": "6348bbcc6b3921648cc0b9a6212ae9d849844cde"
+  "sha1": "dbad6d9c8c63fa6da44721b35999d93548c30323"
  },
  "Översikt/Examinerande uppgift_ Labb5.html": {
   "added": "2026-11-16T13:29:21",
   "dest": "exercise/Examinerande uppgift_ Labb5.html",
   "own": true,
   "sha1": "10bb9692d05e6fc5db27e343bcab49a21a5767b5"
+ },
+ "Översikt/Examinerande uppgift_ Labb6.html": {
+  "added": "2026-12-02T13:06:55",
+  "dest": "exercise/Examinerande uppgift_ Labb6.html",
+  "own": true,
+  "sha1": "1ab6205465bb5e45a3bf446b7f303032c2a59362"
+ },
+ "Översikt/F11 (2).pdf": {
+  "added": "2026-12-02T13:06:55",
+  "dest": "lecture/F11 (2).pdf",
+  "own": true,
+  "sha1": "f6ee52b3ed05a3746f029cc06ea81870584c3022"
  },
  "Översikt/F11.pdf": {
   "added": "2026-11-16T13:29:21",
@@ -2590,11 +2614,27 @@
   "own": true,
   "sha1": "be241eb09c39549c8979999258ee1df70074cdd2"
  },
+ "Översikt/app (2).js": {
+  "added": "2026-12-02T13:06:55",
+  "dest": "other/app (2).js",
+  "own": true,
+  "sha1": "9bb56fd607e06d8ae0f5edd9bef58ff1a83322d0"
+ },
  "Översikt/app.js": {
   "added": "2026-11-16T13:29:21",
   "dest": "other/app.js",
   "own": true,
   "sha1": "d4eb439942708bd1b23203375f6bf13f8c13a724"
+ },
+ "Översikt/apple-touch-icon-KTH-logo-180x180.png": {
+  "dest": "other/apple-touch-icon-KTH-logo-180x180.png",
+  "own": false,
+  "sha1": "d83e1071b1eeb26722fe122187702e08cc515628"
+ },
+ "Översikt/backtotop (2).js": {
+  "dest": "other/backtotop.js",
+  "own": false,
+  "sha1": "7b63a1895a8ffacf2acd590b54ceaf3ef0a2bdc2"
  },
  "Översikt/backtotop.js": {
   "added": "2026-11-16T13:29:21",
@@ -2632,6 +2672,12 @@
   "own": true,
   "sha1": "75476852b737554704432bf05b07edc110de9a26"
  },
+ "Översikt/frl12.pdf": {
+  "added": "2026-12-02T13:06:55",
+  "dest": "lecture/frl12.pdf",
+  "own": true,
+  "sha1": "44d66e066a28c81b3fbb80e9d91936ccd1c5efa8"
+ },
  "Översikt/gitmagic.pdf": {
   "added": "2026-11-16T13:29:21",
   "dest": "other/gitmagic.pdf",
@@ -2643,6 +2689,11 @@
   "dest": "exercise/jquery-3.2.1.slim.min.js",
   "own": true,
   "sha1": "9e89d1515bc4c371b86f4cb1002fd8e377c1829f"
+ },
+ "Översikt/klaro-no-css (2).js": {
+  "dest": "other/klaro-no-css.js",
+  "own": false,
+  "sha1": "3807f847d43fe5c0af6f0bf3b230a22edc836e65"
  },
  "Översikt/klaro-no-css.js": {
   "added": "2026-11-16T13:29:21",
@@ -2661,6 +2712,11 @@
   "dest": "other/logo.png",
   "own": true,
   "sha1": "07faa3c90a0296e53e17eebf099a358740525a16"
+ },
+ "Översikt/logotype-blue-ff671d438dd60cb940a663d2fd5e0cf9.svg": {
+  "dest": "other/logotype-blue-ff671d438dd60cb940a663d2fd5e0cf9.svg",
+  "own": false,
+  "sha1": "e14954eee6b76db6a38ed37eff0c41c0cdfe3b77"
  },
  "Översikt/logotype-blue.svg": {
   "dest": "other/logotype-blue-ff671d438dd60cb940a663d2fd5e0cf9.svg",
@@ -2721,10 +2777,22 @@
   "own": true,
   "sha1": "008ac757cb0b0ec3aaea846cfb90376d72f0efa2"
  },
+ "Översikt/widget (2).js": {
+  "added": "2026-12-02T13:06:55",
+  "dest": "exercise/widget (2).js",
+  "own": true,
+  "sha1": "a5bd5e1d484d06634ae4dddced4fd7dbf2dad346"
+ },
  "Översikt/widget.js": {
   "dest": "other/widget.js",
   "own": false,
   "sha1": "03975668c4c5e00c5ca909e5b7f4ec8badc6eaa6"
+ },
+ "Översikt/widgetData (2).js": {
+  "added": "2026-12-02T13:06:55",
+  "dest": "exercise/widgetData (2).js",
+  "own": true,
+  "sha1": "c619b8e29581e1b0602cadbba30d5eee6c43dad0"
  },
  "Översikt/widgetData.js": {
   "added": "2026-11-16T13:29:21",
@@ -2733,9 +2801,9 @@
   "sha1": "e4e3dbf60752ee412c5b0747cc84a4337f17fd52"
  },
  "Översikt/Översikt.html": {
-  "added": "2026-11-16T13:29:21",
+  "added": "2026-12-02T13:06:55",
   "dest": "other/Översikt.html",
   "own": true,
-  "sha1": "61b3025aa6cd67af937e4411e3ca1240ae2aa160"
+  "sha1": "5c70f9e44c5bb9e8b3e7751cc7510e8c781a394c"
  }
 }

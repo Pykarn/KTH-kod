@@ -43,6 +43,12 @@
   "own": true,
   "sha1": "507133c120da5e643b635e402800f29ab39ca5a4"
  },
+ "Exercise session 4 (2).pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "exercise/Exercise session 4 (2).pdf",
+  "own": true,
+  "sha1": "09a9af10b7df68066ce904bfef88ad3a56ebf999"
+ },
  "Exercise session 4.pdf": {
   "dest": "exercise/Exercise session 4.pdf",
   "own": true,
@@ -52,6 +58,12 @@
   "dest": "exercise/Exercise session 5 old.pdf",
   "own": true,
   "sha1": "98be471bc8ee6554517401bf5fd13c8657f4315f"
+ },
+ "Exercise session 5.pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "exercise/Exercise session 5.pdf",
+  "own": true,
+  "sha1": "fd9977767060e9b12b7a69805bcec53f95619484"
  },
  "Exercise session 6.pdf": {
   "dest": "exercise/Exercise session 6.pdf",
@@ -118,10 +130,34 @@
   "own": true,
   "sha1": "854b6c5d01750e9e4668317d82e2a0fd7e47c506"
  },
+ "Homework assignment 2 (no bonus point).html": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "exercise/Homework assignment 2 (no bonus point).html",
+  "own": true,
+  "sha1": "f5a35ba81eda35de5cf1e4f40e00daa202f07e5b"
+ },
  "Homework assignment 2.pdf": {
   "dest": "exercise/Homework assignment 2.pdf",
   "own": true,
   "sha1": "44971cc329415aca140b7240fe6b2a74ab36ded2"
+ },
+ "Homework assignment 3 (bonus point).html": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "exercise/Homework assignment 3 (bonus point).html",
+  "own": true,
+  "sha1": "76806c0f8b80026c638bfd4ab797aa6a34db877a"
+ },
+ "Homework assignment 3.pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "exercise/Homework assignment 3.pdf",
+  "own": true,
+  "sha1": "b2ac404e4b745e285a48d4b55768a0e3c59699c8"
+ },
+ "Homework assignment 3/hw3data.m": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "exercise/hw3data.m",
+  "own": true,
+  "sha1": "2dd482478286a0ea9f03f1d4e6b9913d3128ad35"
  },
  "Lecture 1.pdf": {
   "dest": "lecture/Lecture 1.pdf",
@@ -233,11 +269,47 @@
   "own": false,
   "sha1": "112ec83c6e33be45041e29e35d814c74c26a9a34"
  },
+ "Lecture notes/Lecture 10 with annotations.pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "lecture/Lecture 10 with annotations.pdf",
+  "own": true,
+  "sha1": "619e0c28b931ac018245f884c848dba90f963b90"
+ },
+ "Lecture notes/Lecture 11 with annotations.pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "lecture/Lecture 11 with annotations.pdf",
+  "own": true,
+  "sha1": "94eb02ec70c21d78d90720bc73e0c2dc8329ede9"
+ },
+ "Lecture notes/Lecture 12 with annotations.pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "lecture/Lecture 12 with annotations.pdf",
+  "own": true,
+  "sha1": "21178cd7befa1ac9e083b08253416e8e674a14e0"
+ },
+ "Lecture notes/Lecture 12.pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "lecture/Lecture 12_1.pdf",
+  "own": true,
+  "sha1": "f9360091b6c5201d9cbcced15afd7646e821a152"
+ },
  "Lecture notes/Lecture 7.pdf": {
   "added": "2026-11-16T13:33:21",
   "dest": "lecture/Lecture 7_1.pdf",
   "own": true,
   "sha1": "3dd55d2a8d15d1827bbb5c8bb2792131440e1966"
+ },
+ "Lecture notes/Lecture 8 with annotations.pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "lecture/Lecture 8 with annotations.pdf",
+  "own": true,
+  "sha1": "d53bff72b56c2799a8fb190acca3a850f6241495"
+ },
+ "Lecture notes/Lecture 9 with annotations.pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "lecture/Lecture 9 with annotations.pdf",
+  "own": true,
+  "sha1": "15d95edef3ff889c0bb55754c18068c2776331db"
  },
  "Note on linear programming duality.pdf": {
   "dest": "literature/Note on linear programming duality.pdf",
@@ -250,10 +322,10 @@
   "sha1": "10f5c9fdb8a348f342cf29c9fb1a71988a3c3920"
  },
  "Plan for the exercises sessions and recommended exercises.html": {
-  "added": "2026-11-16T13:33:21",
+  "added": "2026-12-02T13:08:24",
   "dest": "exercise/Plan for the exercises sessions and recommended exercises.html",
   "own": true,
-  "sha1": "ee065bb421569ee5ba1c02c2ee88c9f09fb0c26d"
+  "sha1": "e30f9e4dd595d8f891980778b830022e3516c6f8"
  },
  "Theory results.pdf": {
   "dest": "literature/Theory results.pdf",
@@ -267,6 +339,18 @@
   "own": true,
   "sha1": "72bf6117e15442c180ffac560d6a48dd46516bbc"
  },
+ "app (3).js": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "other/app (3).js",
+  "own": true,
+  "sha1": "9bb56fd607e06d8ae0f5edd9bef58ff1a83322d0"
+ },
+ "app (4).js": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "other/app (4).js",
+  "own": true,
+  "sha1": "f5a04ce334604f80076f726a61855d91b93e42c3"
+ },
  "app.js": {
   "added": "2026-11-16T13:33:21",
   "dest": "other/app.js",
@@ -277,6 +361,16 @@
   "added": "2026-11-16T13:33:21",
   "dest": "other/backtotop (2).js",
   "own": true,
+  "sha1": "7b63a1895a8ffacf2acd590b54ceaf3ef0a2bdc2"
+ },
+ "backtotop (3).js": {
+  "dest": "other/backtotop (2).js",
+  "own": false,
+  "sha1": "7b63a1895a8ffacf2acd590b54ceaf3ef0a2bdc2"
+ },
+ "backtotop (4).js": {
+  "dest": "other/backtotop (2).js",
+  "own": false,
   "sha1": "7b63a1895a8ffacf2acd590b54ceaf3ef0a2bdc2"
  },
  "backtotop.js": {
@@ -296,6 +390,132 @@
   "own": true,
   "sha1": "6b96555fff01f980f792cef524d0b2916b2072ba"
  },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/README.md",
+  "own": true,
+  "sha1": "03c36d842d5417876f25bc7e392be73821648051"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/abstract.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/abstract.tex",
+  "own": true,
+  "sha1": "0c63c8ce0c96f6dfccb38aa1e829439e75aa559e"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/architecture.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/architecture.tex",
+  "own": true,
+  "sha1": "1684018402baff63b8d25391db47ab7e707c00fb"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/band.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/band.tex",
+  "own": true,
+  "sha1": "8d0736e3fe191165d7c73b4d37ee4f2c15a94259"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/calibration.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/calibration.tex",
+  "own": true,
+  "sha1": "dc1a3fdb83fef115d46229e8f3f9e88d8355f6a4"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/closing.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/closing.tex",
+  "own": true,
+  "sha1": "8c34f496cbb4ce239f2688347fb922eed30fc6f7"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/compression.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/compression.tex",
+  "own": true,
+  "sha1": "4d98c877100deefd931d83b4c8879bbc7fdeec49"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/contractions.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/contractions.tex",
+  "own": true,
+  "sha1": "44d0317a4619dc5678cc48b518475846d297265c"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/games.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/games.tex",
+  "own": true,
+  "sha1": "7e7810c4b6b124d93a7e7d8e69b4af8dfd4d5287"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/history.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/history.tex",
+  "own": true,
+  "sha1": "d32c5430a6821a1198d1960556e0acabfc8134b2"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/introduction.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/introduction.tex",
+  "own": true,
+  "sha1": "5e1c5979a1e6b70f297d2e04dc2206283cd4ac83"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/invest.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/invest.tex",
+  "own": true,
+  "sha1": "90ee3dc53ad367c20714e7bf7db3fa3b6c89cecf"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/lp.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/lp.tex",
+  "own": true,
+  "sha1": "11f808ca86c4188275162e7d9451036b71025824"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/main.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/main.tex",
+  "own": true,
+  "sha1": "9c0f5d3e99cc7ef4a2b0779370393eb19120780e"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/overview.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/overview.tex",
+  "own": true,
+  "sha1": "c0f7d92db28a109337b6ba9d4f82157ce3016adb"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/prices.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/prices.tex",
+  "own": true,
+  "sha1": "78303e027404971346b27868c672aa286a2eae46"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/quadratic.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/quadratic.tex",
+  "own": true,
+  "sha1": "f195b3074ad44ed7560cbde010a04aea3025c4f6"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/references.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/references.tex",
+  "own": true,
+  "sha1": "7ea9a8abb79697cc75c6d806ebb32cdca9d6d396"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/scale.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/scale.tex",
+  "own": true,
+  "sha1": "3fe6c06a3616b87690f64bbb25545bc68cebbdcb"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/update.tex": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/build/update.tex",
+  "own": true,
+  "sha1": "e70334100e1be88ef955fef56bc3483959429744"
+ },
+ "github_math/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf",
+  "own": true,
+  "sha1": "7cb57110b28d40ec714f9d3a5a8612f1b308497c"
+ },
  "hw1data.m": {
   "dest": "exercise/hw1data_1.m",
   "own": true,
@@ -305,6 +525,16 @@
   "added": "2026-11-16T13:33:21",
   "dest": "other/klaro-no-css (2).js",
   "own": true,
+  "sha1": "3807f847d43fe5c0af6f0bf3b230a22edc836e65"
+ },
+ "klaro-no-css (3).js": {
+  "dest": "other/klaro-no-css (2).js",
+  "own": false,
+  "sha1": "3807f847d43fe5c0af6f0bf3b230a22edc836e65"
+ },
+ "klaro-no-css (4).js": {
+  "dest": "other/klaro-no-css (2).js",
+  "own": false,
   "sha1": "3807f847d43fe5c0af6f0bf3b230a22edc836e65"
  },
  "klaro-no-css.js": {
@@ -368,6 +598,11 @@
   "own": true,
   "sha1": "b959f5b19b5f18c4c8d64f9aecbfc78dc70822e4"
  },
+ "vendor (2).js": {
+  "dest": "other/vendor.js",
+  "own": false,
+  "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+ },
  "vendor.js": {
   "added": "2026-11-16T13:33:21",
   "dest": "other/vendor.js",
@@ -396,6 +631,18 @@
   "dest": "other/widgetData (3).js",
   "own": true,
   "sha1": "3be597cf7d1eeb5b40986fb8ef70d20a3cd24a64"
+ },
+ "widgetData (4).js": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "other/widgetData (4).js",
+  "own": true,
+  "sha1": "5087bc1c5ed701ca2435509e2ad20557adc99d1c"
+ },
+ "widgetData (5).js": {
+  "added": "2026-12-02T13:08:24",
+  "dest": "other/widgetData (5).js",
+  "own": true,
+  "sha1": "3f2bb750b4dde1a0fdc94642a7e80a7135231c63"
  },
  "widgetData.js": {
   "added": "2026-11-16T13:33:21",
